@@ -15,7 +15,7 @@ coverage
 *.local
 
 # Editor directories and files
-.vscode/*
+*.vscode/*
 !.vscode/extensions.json
 .idea
 *.suo
@@ -39,6 +39,7 @@ __screenshots__/
 *.timestamp-*-*.mjs
 
 */.env*
+.env
 
 # Binaries for programs and plugins
 *.exe
@@ -62,3 +63,10 @@ profile.cov
 # Go workspace file
 go.work
 go.work.sum
+
+*/.scannerwork
+.scannerwork/*
+.sonar*
+
+*.sh.same
+*.same

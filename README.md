@@ -17,5 +17,9 @@ For Sellers
 ## 🛠️ Tech Stack
 **Backend:** Spring Boot  
 **Frontend:** VueJS, Tailwindcss  
-**Database:** PostgreSQL  
+**Database:** MariaDB  
 **DevOps:** Docker, Docker Compose
+**Automated Tools:** SonarQube
+
+# Preview Screenshot
+<img width="471" height="460" alt="image" src="https://github.com/user-attachments/assets/74b210d0-252b-4bc4-b3b1-d40251331668" />

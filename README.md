@@ -15,7 +15,7 @@ For Sellers
 - Sales Tracking: Real-time updates to total sales and revenue.
 
 ## 🛠️ Tech Stack
-Backend: Spring Boot
-Frontend: VueJS, Tailwindcss
-Database: PostgreSQL
-DevOps: Docker, Docker Compose
+**Backend:** Spring Boot  
+**Frontend:** VueJS, Tailwindcss  
+**Database:** PostgreSQL  
+**DevOps:** Docker, Docker Compose
